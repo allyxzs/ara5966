@@ -1,0 +1,10 @@
+name: ara5966
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Milk & Artisan Cheese Organizer — Homemade artisan cheese planner (ARA 5966, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5966:
+    main: src/main.cr

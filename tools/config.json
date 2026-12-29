@@ -1,0 +1,33 @@
+{
+ "n": 5966,
+ "name": "Milk & Artisan Cheese Organizer",
+ "function": "Homemade artisan cheese planner",
+ "palette": "#a0c4ff",
+ "layout": "rows",
+ "port": 59660,
+ "defaults": [
+  42.0,
+  10.5,
+  2.0,
+  9.0
+ ],
+ "result": [
+  31.5,
+  3.5,
+  28.5,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (dairy tasks)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M24 78 a38 30 0 0 1 72 0 Z\" fill=\"none\" stroke=\"#a0c4ff\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M16 92 h88\" stroke=\"#a0c4ff\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"48\" cy=\"66\" r=\"5\" fill=\"none\" stroke=\"#a0c4ff\" stroke-width=\"4\"/><circle cx=\"72\" cy=\"58\" r=\"4\" fill=\"none\" stroke=\"#a0c4ff\" stroke-width=\"4\"/></svg>"
+}
